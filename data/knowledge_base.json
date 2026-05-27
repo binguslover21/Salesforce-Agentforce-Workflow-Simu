@@ -1,0 +1,58 @@
+[
+  {
+    "id": "KB-001",
+    "title": "Troubleshooting Connectivity Issues",
+    "category": "Connectivity issue",
+    "keywords": ["connectivity", "latency", "packet loss", "network", "circuit", "intermittent"],
+    "summary": "Steps for validating network impact, collecting timestamps, checking circuit status, and requesting traceroute or packet-loss evidence."
+  },
+  {
+    "id": "KB-002",
+    "title": "Customer Portal Access Request Process",
+    "category": "Access request",
+    "keywords": ["access", "permission", "role", "provision", "entitlement", "approval"],
+    "summary": "Guidance for verifying requester authorization and provisioning the correct portal role after account approval."
+  },
+  {
+    "id": "KB-003",
+    "title": "Billing Discrepancy Review Checklist",
+    "category": "Billing discrepancy",
+    "keywords": ["billing", "invoice", "charge", "credit", "refund", "dispute", "overcharged"],
+    "summary": "Checklist for comparing invoice line items, contract terms, service dates, credits, and dispute documentation."
+  },
+  {
+    "id": "KB-004",
+    "title": "Service Outage Customer Communication Guide",
+    "category": "Service outage",
+    "keywords": ["outage", "down", "unavailable", "major incident", "service interruption", "production impact"],
+    "summary": "Guidance for confirming outage scope, routing to major incident management, and preparing customer-facing updates."
+  },
+  {
+    "id": "KB-005",
+    "title": "Deployment Delay Triage Playbook",
+    "category": "Deployment delay",
+    "keywords": ["deployment", "delay", "implementation", "install", "provisioning", "go-live", "activation"],
+    "summary": "Playbook for reviewing implementation milestones, blockers, dependencies, and revised target dates."
+  },
+  {
+    "id": "KB-006",
+    "title": "Portal Login and MFA Recovery",
+    "category": "Portal login issue",
+    "keywords": ["login", "password", "mfa", "portal", "authentication", "locked out", "sso"],
+    "summary": "Steps for identity verification, password reset, account unlock, MFA recovery, and SSO troubleshooting."
+  },
+  {
+    "id": "KB-007",
+    "title": "Cross-Connect Request Intake Checklist",
+    "category": "Cross-connect request",
+    "keywords": ["cross-connect", "cross connect", "loa", "cfa", "fiber", "patch", "interconnection", "demarc"],
+    "summary": "Required information for cross-connect requests, including site, cage, demarc, LOA/CFA details, and patching needs."
+  },
+  {
+    "id": "KB-008",
+    "title": "Customer Support Escalation Policy",
+    "category": "Escalation policy",
+    "keywords": ["escalation", "sla", "security", "data loss", "repeated issue", "unresolved", "failed resolution"],
+    "summary": "Policy guidance for escalating low-confidence, high-impact, SLA-sensitive, unresolved, or repeatedly failed support cases."
+  }
+]

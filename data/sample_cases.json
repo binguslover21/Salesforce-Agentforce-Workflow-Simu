@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Connectivity outage",
+    "customer_name": "Apex Financial Systems",
+    "account_type": "Enterprise",
+    "subject": "Primary connectivity is down in the production environment",
+    "description": "Customer reports a complete outage affecting production connectivity. Multiple users cannot reach hosted services and the issue is blocking business operations.",
+    "product_service": "Dedicated connectivity service",
+    "current_priority": "High",
+    "existing_notes": "Customer says this may breach SLA if not restored quickly. Previous ticket showed intermittent packet loss yesterday."
+  },
+  {
+    "name": "Billing dispute",
+    "customer_name": "Northstar Retail Group",
+    "account_type": "Strategic",
+    "subject": "Billing dispute for unexpected cross-connect charge",
+    "description": "Customer disputes an invoice line item and says they were overcharged for a service that should have been credited.",
+    "product_service": "Billing and account services",
+    "current_priority": "Medium",
+    "existing_notes": "Account manager requested urgent review because the customer executive has escalated the dispute."
+  },
+  {
+    "name": "Portal login issue",
+    "customer_name": "BrightWave Analytics",
+    "account_type": "Mid-market",
+    "subject": "User locked out of customer portal",
+    "description": "A support contact cannot login after an MFA device change. Password reset did not resolve the authentication issue.",
+    "product_service": "Customer portal",
+    "current_priority": "Medium",
+    "existing_notes": "No prior escalation. User needs access to review open cases."
+  },
+  {
+    "name": "Cross-connect request",
+    "customer_name": "MetroCloud Exchange",
+    "account_type": "Partner",
+    "subject": "New cross-connect request for deployment",
+    "description": "Customer needs a new cross-connect and has provided LOA and CFA details for the target cage and demarc.",
+    "product_service": "Interconnection services",
+    "current_priority": "Low",
+    "existing_notes": "Deployment is scheduled for next week. No outage or customer-impacting incident reported."
+  },
+  {
+    "name": "Deployment delay",
+    "customer_name": "HelioHealth Platforms",
+    "account_type": "Enterprise",
+    "subject": "Deployment delay may affect go-live date",
+    "description": "Customer reports that service activation is delayed and the implementation timeline is at risk. They need a revised target date.",
+    "product_service": "Service deployment",
+    "current_priority": "Medium",
+    "existing_notes": "Project team is waiting on provisioning confirmation. Customer has asked for status updates twice."
+  }
+]
